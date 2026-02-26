@@ -1,0 +1,40 @@
+{
+  "name": "@eir-space/skills",
+  "version": "0.1.0",
+  "description": "CLI for the skills.eir.space health skill registry",
+  "type": "module",
+  "author": "Eir Space",
+  "homepage": "https://skills.eir.space",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eir-Space/skills-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Eir-Space/skills-cli/issues"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "files": [
+    "bin/skills.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "skills": "bin/skills.js"
+  },
+  "scripts": {
+    "test:cli": "node bin/skills.js help"
+  },
+  "keywords": [
+    "eir",
+    "skills",
+    "health",
+    "agent",
+    "cli"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

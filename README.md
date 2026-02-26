@@ -1,36 +1,36 @@
-# @eir-space/skills
+# @eir.space/skills
 
 CLI for the `skills.eir.space` health skill registry.
 
 ## Install
 
 ```bash
-npm i -g @eir-space/skills
+npm i -g @eir.space/skills
 ```
 
 ## Usage
 
 ```bash
-npx @eir-space/skills help
+npx @eir.space/skills help
 ```
 
 ### Search
 
 ```bash
-npx @eir-space/skills search pregnancy
+npx @eir.space/skills search pregnancy
 ```
 
 ### Add
 
 ```bash
-npx @eir-space/skills add eir-space/pregnancy
-npx @eir-space/skills add eir-space/pregnancy --clone
+npx @eir.space/skills add eir-space/pregnancy
+npx @eir.space/skills add eir-space/pregnancy --clone
 ```
 
 ### Submit / Update
 
 ```bash
-npx @eir-space/skills submit \
+npx @eir.space/skills submit \
   --name pregnancy \
   --repo https://github.com/Eir-Space/pregnancy \
   --path pregnancy/ \
@@ -40,7 +40,7 @@ npx @eir-space/skills submit \
   --creates-linked-file \
   --linked-files pregnancy.md
 
-npx @eir-space/skills update \
+npx @eir.space/skills update \
   --name pregnancy \
   --repo https://github.com/Eir-Space/pregnancy \
   --path pregnancy/ \
@@ -52,7 +52,7 @@ npx @eir-space/skills update \
 Point the CLI to a non-production API:
 
 ```bash
-npx @eir-space/skills search diabetes --api http://localhost:3000
+npx @eir.space/skills search diabetes --api http://localhost:3000
 ```
 
 Or set:

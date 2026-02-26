@@ -1,6 +1,6 @@
 {
-  "name": "@eir-space/skills",
-  "version": "0.1.0",
+  "name": "@eir.space/skills",
+  "version": "0.1.1",
   "description": "CLI for the skills.eir.space health skill registry",
   "type": "module",
   "author": "Eir Space",
